@@ -20,7 +20,7 @@ namespace Test\Ease\TWB4;
  */
 class WebPageTest extends \Test\Ease\WebPageTest
 {
-    protected WebPage $object;
+    protected $object;
 
     /**
      * Sets up the fixture, for example, opens a network connection.

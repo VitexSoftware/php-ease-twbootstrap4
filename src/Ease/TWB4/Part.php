@@ -32,8 +32,15 @@ class Part extends \Ease\Part
     public static function twBootstrapize()
     {
         parent::jQueryze();
-        \Ease\WebPage::singleton()->includeCSS(\Ease\WebPage::singleton()->bootstrapCSS);
-        \Ease\WebPage::singleton()->includeJavaScript(\Ease\WebPage::singleton()->bootstrapJavaScript);
+        $webPage = \Ease\WebPage::singleton();
+
+        if (isset($webPage->bootstrapCSS)) {
+            $webPage->includeCSS($webPage->bootstrapCSS);
+        }
+
+        if (isset($webPage->bootstrapJavaScript)) {
+            $webPage->includeJavaScript($webPage->bootstrapJavaScript);
+        }
 
         return true;
     }

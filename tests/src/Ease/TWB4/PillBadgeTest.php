@@ -22,7 +22,7 @@ use Ease\TWB4\PillBadge;
  */
 class PillBadgeTest extends \Test\Ease\Html\SpanTagTest
 {
-    protected PillBadge $object;
+    protected $object;
 
     /**
      * Sets up the fixture, for example, opens a network connection.
@@ -48,7 +48,7 @@ class PillBadgeTest extends \Test\Ease\Html\SpanTagTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct('warning');
 
         $mock->__construct('danger', 'content');

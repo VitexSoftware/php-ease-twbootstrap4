@@ -20,7 +20,7 @@ class Checkbox extends \Ease\Html\DivTag
     /**
      * Odkaz na checkbox.
      */
-    public \Ease\Html\CheckboxTag $checkbox = null;
+    public ?\Ease\Html\CheckboxTag $checkbox = null;
 
     /**
      * Checkbox pro TwitterBootstrap4.

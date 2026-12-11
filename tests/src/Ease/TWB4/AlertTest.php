@@ -22,7 +22,7 @@ use Ease\TWB4\Alert;
  */
 class AlertTest extends \Test\Ease\Html\DivTagTest
 {
-    protected Alert $object;
+    protected $object;
 
     /**
      * Sets up the fixture, for example, opens a network connection.
@@ -48,7 +48,7 @@ class AlertTest extends \Test\Ease\Html\DivTagTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct('warning');
 
         $mock->__construct('danger', 'content');
